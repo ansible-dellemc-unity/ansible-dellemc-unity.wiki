@@ -6,9 +6,9 @@ Pay attention, that you need cloned ansible repo to debug modules.
 
 2. Read [Ansible developing modules general](https://docs.ansible.com/ansible/2.3/dev_guide/developing_modules_general.html)
 
-3. You need [patch](https://github.com/SPBSTUandDELLEMC-unity-ansible/ansible-dellemc-unity/blob/petrov/test-module.patch) to be applied to `hacking/test-module`:
+3. You need [patch](https://github.com/SPBSTUandDELLEMC-unity-ansible/ansible-dellemc-unity/blob/petrov/ansible.patch) to be applied:
 ```
-patch --strip=1 < ./hacking/test-module.patch
+patch --strip=1 < ./hacking/ansible.patch
 ```
 
 4. In ansible environment:
