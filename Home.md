@@ -8,7 +8,7 @@ Pay attention, that you need cloned ansible repo to debug modules.
 
 3. You need [patch](https://github.com/SPBSTUandDELLEMC-unity-ansible/ansible-dellemc-unity/blob/petrov/ansible.patch) to be applied:
 ```
-patch --strip=1 < ./hacking/ansible.patch
+patch --strip=1 < ./ansible.patch
 ```
 
 4. In ansible environment:
