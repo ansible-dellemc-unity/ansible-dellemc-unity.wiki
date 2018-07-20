@@ -1,6 +1,6 @@
 ## How to run playbooks
 To run playbooks from anywhere you want, you need to edit parameter "library" in ansible.cfg on your local machine.<br>
-In Unix: `etc/ansible/ansible.cfg`
+In Unix: `/etc/ansible/ansible.cfg`
 Change string with library like = "path/to/your/ansible-dellemc-unity/library"
 
 Otherwise, you need to run playbooks from library folder, like:
