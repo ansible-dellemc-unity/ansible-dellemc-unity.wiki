@@ -12,6 +12,6 @@ To create file access at least you need folowing REST objects:
 
 Anyway you should create pool and host, that allows you to connect to your share.
 
-## How to create file access using these modules and playbooks
+## How to create file access using Ansible
 
-## How to create file access by UI
+## How to create file access using Unisphere VSA
