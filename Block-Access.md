@@ -17,7 +17,7 @@ You need at least 4 objects to configure block access, that you can find in UI (
 
   #### In Unix:
 
-  `sudo iscsiadm -m discovery -t sendtargets -p IP` where IP = ip of yout initiator, that your created. You find it in UI: Block -> ISCSI Interface -> IP Address <br>
+  `sudo iscsiadm -m discovery -t sendtargets -p IP` where IP = ip of your initiator, that your created. You find it in UI: Block -> ISCSI Interface -> IP Address <br>
 Response of the command above is like: IP:PORT , Unity IQN; Use this info to login by this command: <br>
   `sudo iscsiadm -m node --targetname "Unity IQN" --portal "IP:PORT" --login`<br><br>
 
