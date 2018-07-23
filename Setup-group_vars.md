@@ -14,7 +14,7 @@ Unity default password:
 
 - `default_password: Password123#`
 
-New password for Unity, which you setup, when run first playbook.
+When you run first playbook, you have to set up new password for Unity:
 
 - `unity_password: Password123!`
 
