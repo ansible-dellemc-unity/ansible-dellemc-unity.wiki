@@ -1,0 +1,44 @@
+## Unity vars
+
+Contains constants for login to unity.
+
+Unity IP address:
+
+- `unity_ip: 192.168.70.217`
+
+Unity username:
+
+- `unity_username: admin`
+
+Unity default password:
+
+- `default_password: Password123#`
+
+New password for Unity, which you setup, when run first playbook.
+
+- `unity_password: Password123!`
+
+***
+
+## REST-object default names
+
+Some REST-objects need name for creation.
+
+- `pool_name: default_pool_name`
+- `lun_name: default_lun_name`
+- `host_name: default_host_name`
+- `nasServer_name: default_nasServer_name`
+
+***
+
+## Other parameters
+
+For fileInterface creation, you need to know Unity IP port ID and IP address.
+
+- `fileInterface_ipPort: spa_eth0`
+- `fileInterface_ipAddress: 192.168.70.223`
+
+For filesystem creation, you need to specify size in bytes:
+
+- `filesystem_size: 5368709120` 5 GB
+
