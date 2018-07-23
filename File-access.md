@@ -14,9 +14,9 @@ Anyway you should create pool and host, that allows you to connect to your share
 
 ## How to create file access using Ansible
 
-Firstly, you need to setup group_vars. See special page.
+Firstly, you need to setup group_vars. Look at [special page](https://github.com/ansible-dellemc-unity/ansible-dellemc-unity/wiki/Setup-group_vars).
 
-All the parameters to run playbooks are listed in group_vars or can be passed from terminal (see Ansible documentation for more)
+All the parameters to run playbooks are listed in group_vars or can be passed from terminal (look at Ansible documentation for more)
 
 `ansible-playbook <playbook_name> -e "key=value"`
 
