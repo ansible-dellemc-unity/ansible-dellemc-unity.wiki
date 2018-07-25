@@ -13,7 +13,7 @@ Pay attention, that you need cloned ansible repo to debug modules.
 
 2. Read [Ansible developing modules general](https://docs.ansible.com/ansible/2.3/dev_guide/developing_modules_general.html)
 
-3. You need [patch](https://github.com/ansible-dellemc-unity/ansible-dellemc-unity/blob/petrov/ansible.patch) to be applied:
+3. You need [patch](https://github.com/ansible-dellemc-unity/ansible-dellemc-unity/commit/9dac385588a92c58498f75168fbd449d204c17a7) to be applied:
 ```
 patch --strip=1 < ./ansible.patch
 ```
