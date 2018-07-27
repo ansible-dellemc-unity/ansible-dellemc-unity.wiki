@@ -8,6 +8,29 @@ Otherwise, you need to run playbooks from library folder, like:
 
 
 ## How to debug your module:
+
+### Varian with using python debugger (pdb)
+
+[Ansible Documentation. Debugging](https://docs.ansible.com/ansible/latest/dev_guide/developing_modules_general.html?highlight=debugging#debugging-local)
+
+Steps:
+1. Create JSON arguments for your module, for example
+      
+       {
+       "ANSIBLE_MODULE_ARGS": {
+               "login": {
+                    "unityIP": "192.168.0.0",
+                    "login": "admin",
+                    "password": "Password123#"
+               }
+           }
+       }
+2. Run your module using pdb <br>
+   `python -m pdb <module path> <arguments path>`
+3. Look at [pdb docs](https://docs.python.org/3/library/pdb.html)
+
+### Variant provided by Ansible
+
 1. Read [Ansible development guideline](http://docs.ansible.com/ansible/latest/dev_guide/developing_modules_general.html)  
 Pay attention, that you need cloned ansible repo to debug modules.
 
