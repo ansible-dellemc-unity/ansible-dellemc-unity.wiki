@@ -34,3 +34,17 @@ You should to enter **resource_type**, **action**(action name), **required** and
           parameter_1: my_parameter_1
           parameter_2: my_parameter_2
           ...
+
+**Example**
+
+    - name: create lun
+      commonGetPost:
+        login:
+          unityIP: "{{ unity_host }}"
+          username: "{{ unity_username }}"
+          password: "{{ unity_password }}"
+        post:
+          resource_type: storageResource
+          action: createLun
+          name: TestLun
+          lunParameters: {pool: {id: my_pool_id}, size: my_size}
