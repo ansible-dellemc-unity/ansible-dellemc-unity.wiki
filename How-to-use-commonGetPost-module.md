@@ -14,7 +14,16 @@ If you know the **id** of the instance module can retrieve info about that insta
 
 **Example**
 
-`[ansible-dellemc-unity/playbooks/getters/unity_get.yml](https://github.com/ansible-dellemc-unity/ansible-dellemc-unity/blob/master/playbooks/getters/unity_get.yml)`
+    - name: Get lun
+      commonGetPost:
+        login:
+          unityIP: "{{ unity_host }}"
+          username: "{{ unity_username }}"
+          password: "{{ unity_password }}"
+        get:
+          resource_type: lun
+          fields: {name}
+
 
 ## Post requests
 You should to enter **resource_type**, **action**(action name), **required** and **optional** **parameters** for the action.
