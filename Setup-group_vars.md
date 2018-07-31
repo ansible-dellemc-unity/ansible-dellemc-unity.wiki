@@ -2,7 +2,12 @@ You don't always want to input the values from the terminal, so group_vars can b
 This is the example of what can be inside. All of the parameters are used in the playbooks, but 
 they can also be passed through the command line. 
 
+
 All the values given are here just for sake of the example. 
+
+We consider it a bad practice to store your username and password in plain text in group var, but
+to make testing easier and faster we've added it here.
+
 
 ## Unity vars
 
