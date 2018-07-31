@@ -1,3 +1,9 @@
+You don't always want to input the values from the terminal, so group_vars can be quite useful.
+This is the example of what can be inside. All of the parameters are used in the playbooks, but 
+they can also be passed through the command line. 
+
+All the values given are here just for sake of the example. 
+
 ## Unity vars
 
 Contains constants for login to unity.
