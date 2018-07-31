@@ -4,7 +4,7 @@ You need at least 4 objects to configure block access, that you can find in UI (
 
 ### Right order of actions:
 
-1) Go to the tab "Pools", make sure that there is at least 1 pool. (see how to create new pool on file access wiki page)
+1) Go to the tab "Pools", make sure that there is at least 1 pool. (see how to create new pool on [file access wiki page](https://github.com/ansible-dellemc-unity/ansible-dellemc-unity/wiki/File-access#how-to-create-file-access-using-unisphere-vsa))
 2) Go to the tab "Block" -> "iSCSI Interfaces" -> Click '+' (Add new iSCSI interface) -> Choose ethernet port, enter IP-address where to create interface and mask for this IP -> OK
 
 3) Discover initiators:
