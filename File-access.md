@@ -4,7 +4,7 @@ To create file access at least you need folowing REST objects:
 
 * pool
 * nasServer
-* fileSystem
+* filesystem
 * nfsShare/cifsShare
 * host
 * nfsServer/cifsServer
@@ -14,9 +14,9 @@ Anyway you should create pool and host, that allows you to connect to your share
 
 ## How to create file access using Ansible
 
-Firstly, you need to setup group_vars. Look at [special page](https://github.com/ansible-dellemc-unity/ansible-dellemc-unity/wiki/Setup-group_vars).
+Firstly, you need to setup group_vars. Look at ["setup group_vars" page](https://github.com/ansible-dellemc-unity/ansible-dellemc-unity/wiki/Setup-group_vars).
 
-All the parameters to run playbooks are listed in group_vars or can be passed from terminal (look at Ansible documentation for more)
+All the parameters to run playbooks are listed in group_vars or can be passed from terminal (look at [Ansible documnetation](https://docs.ansible.com/ansible/2.5/user_guide/playbooks_variables.html) for more)
 
 `ansible-playbook <playbook_name> -e "key=value"`
 
@@ -37,7 +37,7 @@ This playbook contains creation of
 * filesystem
 * nfsShare
 
-#### Second way (optional configure)
+#### Second way (optional configuration)
 
 Execute list of playbooks step by step:
 
@@ -49,3 +49,4 @@ Execute list of playbooks step by step:
 * `ansible-playbook playbooks/rest_objects/nfsShare/nfsShare_create.yml`
 
 ## How to create file access using Unisphere VSA
+Will be added later
